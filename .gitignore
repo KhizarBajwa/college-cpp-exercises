@@ -1,0 +1,14 @@
+# Visual Studio local state and user-specific settings
+.vs/
+*.suo
+*.user
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+x64/
+
+# Internal handoff notes are for project continuation, not the public portfolio
+HANDOFF.md
